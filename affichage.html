@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style type="text/css">
+	
+	*{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
+		font-family: Poppins, sans-serif;
+	}
+	body{
+		height: 100vh;
+		width: 100%;
+		align-items: center;
+		background: #ccc;
+		justify-content: center;
+		display: flex;
+		flex-wrap: wrap;
+	}
+	.boite{
+		
+		height: auto;
+		width: 80%;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		border-radius: 5px;
+		padding: 20px;
+	}
+	.principal{
+		border: 2px solid transparent;
+		background: #fff;
+		height: 87%;
+		padding: 15px 10px;
+		display: flex;
+		width: 50%;
+		flex-direction: column;
+		justify-content: space-between;
+		border-radius: 5px;
+		box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+	}
+	.infos{
+		border: 2px solid transparent;
+		height: 87%;
+		width: 40%;
+		border-radius: 5px;
+		padding: 15px 10px;
+		
+		justify-content: space-between;
+	}
+	h1{
+		font-size: clamp(1rem, 2vw, 2rem);
+		margin-bottom: 12px;
+		color: #1877f2;
+		text-align: center;
+		font-weight: 600;
+	}
+	p{
+		font-size: clamp(14px, 2vw, 18px);
+	}
+	h2{
+		font-size: clamp(1rem, 2vw, 2rem);
+		margin-bottom: 10px;
+		color: #1877f2;
+		text-align: center;
+		font-weight: 600;
+	}
+	hr{
+		margin-top: -1px;
+		margin-bottom: 28px;
+		
+	}
+	a{
+		text-decoration: none;
+		display: inline-block;
+		padding: 12px;
+		margin-top: 18px;
+		border: 1px solid #ccc;
+		border-radius: 35px;
+		background: #1877f2;
+		color: #fff;
+		cursor: pointer;
+		transition: 0.3s ease;
+	}
+	a:hover{
+		background: #1255f3;
+	}
+	form input {
+		padding: 10px ;
+		width: 100%;
+		border-radius: 12px;
+		margin-top: 10px;
+		border: 1px solid #ccc;
+		margin-bottom: 10px;
+	}
+	form input:focus{
+		outline: none;
+	}
+	form input:hover{
+		border: none;
+		box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+	}
+	textarea{
+		padding: 10px ;
+		width: 100%;
+		border-radius: 12px;
+		margin-top: 10px;
+		border: 1px solid #888;
+		resize: vertical;
+		max-height: 100%;
+		
+	}
+	form{
+		text-align: right;
+	}
+	button{
+		margin-top: 15px;
+		width: 100px;
+		cursor: pointer;
+		color: #111;
+		font-weight: 600;
+		background: #1255f3;
+		border-radius: 12px;
+		border-color: transparent;
+		padding: 10px 20px;
+		transition: 0.3s ease;
+	}
+	button:hover{
+		background: #1877f2;
+		color: #fff;
+	}
+
+</style>
+<body>
+    
+	<div class="boite">
+		<div class="principal">
+			
+			<form>
+				<h2>Contactez-nous</h2>
+				<input type="text" placeholder="Entrer votre nom"required>
+				<input type="email" placeholder="Entrer votre email">
+				<textarea name="message" rows="3" cols="30" placeholder="Votre message ici..."></textarea>
+				<button type="submit">Envoyer</button>
+			</form>
+		</div>
+		<div class="infos">
+			<h1>Besoin d'aide</h1>
+			<hr>
+			<p>Une ou deux phrase qui expliquent le formulaire, pourquoi l'utilisateur doit le remplir, ou des conseils.</p>
+			
+			<a href="#"> voir plus</a>
+		</div>
+	</div>
+	
+
+</body>
+</html>
+    
